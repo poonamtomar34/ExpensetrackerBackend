@@ -77,7 +77,7 @@ const ExpenseController = {
     try {
       const updated = await Expense.findOneAndUpdate(
         { _id: id, userId: user.userId },
-        { $set: { ...update, edited: true } },
+        { $set: { ...update } },
         { new: true, runValidators: true }
       );
 
