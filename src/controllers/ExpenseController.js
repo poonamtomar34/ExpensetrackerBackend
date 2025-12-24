@@ -100,7 +100,7 @@ const ExpenseController = {
     }
   },
 
-  getAllExpenses: async (req, res) => {
+  getAllExpenses: async (req, res) => { 
     const user = req.user;
 
     if (!user || !user.userId)
